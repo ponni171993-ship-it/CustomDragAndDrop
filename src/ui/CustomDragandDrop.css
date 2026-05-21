@@ -1,0 +1,99 @@
+.custom-drag-drop-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 400px;
+}
+
+.left-panel,
+.right-panel {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+.left-panel h3,
+.right-panel h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 16px;
+}
+
+.list-view {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 80px;
+}
+
+.list-item {
+    padding: 10px 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: grab;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.list-item:hover {
+    background-color: #e9ecef;
+    border-color: #adb5bd;
+}
+
+.list-item:active {
+    cursor: grabbing;
+}
+
+.tree-view {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.tree-node {
+    margin: 2px 0;
+}
+
+.tree-node-content {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: grab;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.tree-node-content:active {
+    cursor: grabbing;
+}
+
+.tree-node-content:hover {
+    background-color: #e9ecef;
+    border-color: #adb5bd;
+}
+
+.tree-toggle {
+    margin-right: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    user-select: none;
+    color: #666;
+}
+
+.tree-toggle:hover {
+    color: #333;
+}
+
+.tree-node-name {
+    flex: 1;
+    font-size: 14px;
+}
+
+.tree-children {
+    margin-left: 10px;
+}
